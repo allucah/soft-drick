@@ -1,0 +1,110 @@
+/* -----> about descrption <----*/
+.about_title.title{
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+.about_descrption{
+    width: 100%;
+    max-width: 600px;
+}
+.about_first-pgraph{
+    margin-block: 1.2rem;
+}
+.about_images-content{
+    display: grid;
+    position: relative;
+    place-items: center;
+}
+/* -----> about card <----*/
+
+.about_image-card_imgs img{
+    width:140px;
+
+}
+.about_image-card {
+    transform: translate(-74px, 10px);
+    width: min(169px, 100%);
+    background-color: var(--color-card-bg);
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgb(0, 0, 0, .2);
+    z-index: 1;
+    padding: .5rem;
+
+}
+.about_image-card-stats{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: var(--font-size-h2);
+}
+.about_image-card-stats .stat-number{
+    color: var(--color-title-secondary);
+    font-weight: 700;
+}
+.about_image-card-stats i{
+    color: #a16b75;
+}
+.stat-description{
+    font-size: var(--font-size-small);
+}
+
+.about_image-card_imgs img{
+    width: 100px;
+    padding: .5rem;
+}
+.about_cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+}
+.about_cards-itens{
+    box-shadow: 0px 3px 7px 2px rgb(0, 0, 0, .2);
+    padding: .5rem;
+    border-radius: 1rem;
+    width: 283px;
+}
+.about_cards-itens_label{
+    padding-left: 1rem;
+    display: inline-block;
+}
+.about_cards-itens_label li{
+    border-radius: .2rem;
+    background-color:#a16b7528;
+    font-weight: 600;
+}
+.about_cards-itens_network{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transform: translate(0px, 43px);
+    color: var(--color-title-secondary);
+    font-weight: 600;
+}
+
+.about_cards-itens_network span:nth-child(1){
+    width: 110px;
+}
+.about_cards-itens_network span:nth-child(2){
+    color: #c56577;
+}
+.about_cards-itens_image img{
+    width: 266px;
+    height: 90px;
+}
+.about_numbs-content{
+    gap: 1rem;
+}
+.about_numbs-itens{
+    flex-grow: 1;
+    flex-direction: column;
+}
+.about_numbs-itens dd{
+    font-size: clamp(2rem, 10vw, 3rem);
+    font-weight: 700;
+    color: rgb(235, 76, 78);
+}
+.about_numbs-itens dt{
+    font-size: clamp(1rem, 3vw, 1.2rem);
+    color: var(--color-text-muted);
+}

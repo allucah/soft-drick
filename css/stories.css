@@ -1,0 +1,30 @@
+.stories_header{
+    margin-bottom: 3rem;
+}
+.stories_container{
+    position: relative;
+}
+.stories_cards-content{
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.grid-conteiner.stories_cards-content {
+    column-gap: 4rem;
+}
+.stories_cards{
+    gap: .5rem;
+    box-shadow:2px 2px 2px 1px rgb(0, 0, 0, .1);
+    background-color: var(--color-bg);
+    padding: .1rem;
+
+}
+.stories_cards-desc h4{
+    font-weight: 600;
+    color: var(--color-title-secondary);
+}
+.stories_cards-desc p{
+    color: var(--color-dark);
+    font-size: var(--font-size-small);
+    padding: .5rem .01rem;
+}

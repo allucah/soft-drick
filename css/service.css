@@ -1,0 +1,35 @@
+
+.service_desc-title{
+    font-size: var( --font-size-h2);
+    color: var(--color-link);
+    font-weight: 500;
+}
+.service_desc-pgraph{
+    padding-top:2rem;
+}
+.products_cards-itens_icons i{
+    color:#ffb316 ;
+}
+.service_desc-nation span{
+    font-size: .825rem;
+    color: var(--color-link);
+    opacity: .8;
+}
+.service_desc-nation h4{
+    font-size: .825rem;
+    font-weight: 600;
+    color: var(--color-btn);
+}
+.service_image-content{
+    position: relative;
+}
+.service_image-bg{
+    width: 100%;
+    height: 72%;
+    top: 26%;
+    transform: translatex(3%);
+    background-color: var(--color-second-bg);
+    clip-path: path("M 0 380 L 0,141 A 5,5 0,0,1 272,136 L 278 380 z");
+    position: absolute;
+    z-index: -1;
+}

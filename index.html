@@ -3,19 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Soft-drink</title>
-    <!-------- links ------->
-    <link rel="stylesheet" href="style.css">
+    <title>soft-Drink</title>
+        <link rel="stylesheet" href="style.css">
     <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
 </head>
 <body>
     <header class="header" id="header">
-            <nav class="nav">
-                <a href="#" class="nav__logo">
-                    <img src="./img/logo.webp" alt="logo">
-                </a>
+        <nav class="nav">
+            <a href="#" class="nav__logo flex-display">
+                <img src="./img/logo.webp" alt="Fentimans logo">
+            </a>
 
             <div class="nav__menu" id="nav-menu">
                 <ul class="nav__list">
@@ -32,293 +32,391 @@
                         <a href="#stories" class="nav__links">Stories</a>
                     </li>
                     <li class="nav__itens">
-                        <a href="#sercive" class="nav__links">Sercive</a>
+                        <a href="#service" class="nav__links">Service</a> 
                     </li>
                     <li class="nav__itens">
                         <a href="#join" class="nav__links">Join</a>
                     </li>
                 </ul>
-                <div class="nav__close" id="nav-close">
-                    <i class='bxr  bx-x'></i> 
+                <div class="nav__close icons" id="nav-close">
+                    <i class='bxr bx-x' ></i> 
+                    <span class="sr-only">Close menu</span>
                 </div>
+
                 <div class="nav__imgs">
-                    <img class="nav-lupulo-2" src="./img/lupulo-2.png" alt="lúpulo">
-                    <img class="nav-lupulo-1" src="./img/lupulo-1.png" alt="lúpulo">
+                    <img class="nav-lupulo-2" src="./img/lupulo-2.png" alt="Hops decoration">
+                    <img class="nav-lupulo-1" src="./img/lupulo-1.png" alt="Hops decoration">
                 </div>
             </div>
 
-            <div class="nav_icons">
-                <div class="nav__cart" id="nav-cart">
-                    <i class='bxr  bx-shopping-bag-alt'></i> 
+            <div class="nav_icons flex-display">
+                <div class="nav__cart icons" id="nav-cart">
+                    <i class='bxr bx-shopping-bag-alt' aria-hidden="true"></i>
+                    <span class="sr-only">Shopping cart</span>
                 </div>
 
-                <!-------- dark-mode -------->
-                <div class="nav__toggle" id="nav-toggle">
-                    <i class='bxr  bx-menu'  ></i> 
+                <div class="nav__toggle icons" id="nav-toggle">
+                    <i class='bxr bx-menu' aria-hidden="true"></i>
+                    <span class="sr-only">Open menu</span>
                 </div>
             </div>
-            </nav>
+        </nav>
     </header>
     <main>
         <section id="home">
-            <div class="non-alcohic__content grid-conteiner">
-                <div class="non-alcohic__description ">
-                    <h1 class="text-aniamtion">cola</h1>
-                    <p class="text-aniamtion"> This curiously invigorating cola is inspired by traditional colas from yesteryear and made using infusions of the finest herbal ingredients including sweet cinnamon. </p>
-                    <span class="text-aniamtion"> $280.00</span>
-                    <button class="button text-aniamtion"> Buy Now </button>
+            <div data-anima-container class="home_container grid-conteiner">
+                <!-- column 1: description -->
+                <div class="home_description ">
+                    <h2 data-anima-itens class="home_title title">Cola</h1> 
+                    <p data-anima-itens class="home_paragraph paragraph">This curiously invigorating cola is inspired by traditional colas from yesteryear and made using infusions of the finest herbal ingredients including sweet cinnamon.</p>
+                    <span data-anima-itens class="home_number " data-number="280.00">$280.00</span>
+                    <button data-anima-itens class="home_button button">Buy Now!</button>
                 </div>
-                <div class="non-alcohic__imgs"> 
-                    <figure class="non-alcohic-images">
-                        <img class="img" src="./img/beer-1.webp" alt="beer">
-                        <img class="img" src="./img/beer-1.webp" alt="beer">
+                <!-- column 2: images -->
+                <div class="home_images-content">
+                    <figure class="home_images image-bgc">    
+                        <img class="img center-image" src="./img/beer-1.webp" alt="Cola bottle">
+                        <img class="img" src="./img/beer-1.webp" alt="Cola bottle">
                     </figure>
                 </div>
-                <div class="non-alcohic__card ">
-                    <article class="non-alcohic__mini-card image-animation">
-                        <div class="non-alcohic__mini-bg"></div>
-                        <img src="./img/beer-1.webp" alt="beer">
-                        <p>peach Malt</p>
-                        <div class="non-alcohic-price">
-                            <span>Price</span>
-                            <span>$20</span>
+                <!-- column 3: about products -->
+                <div class="home_about-products">
+                    <article class="home_about-products__card flex-display">
+                        <figure class="home_about-products__img">
+                            <img src="./img/beer-1.webp" alt="Peach Malt beer bottle">
+                            <figcaption>Peach Malt</figcaption>
+                        </figure>
+                        <div class="home_about-products-desc">
+                            <dl class="home_about-products__price">
+                                <dt>Price</dt>
+                                <dd>$20</dd>
+                            </dl>
+                            <button class="home_about-products__button button">Buy Now</button>
                         </div>
-                        <button class="button">Buy now</button>
                     </article>
-                    <div class="non-alcohic__second-descption">
-                        <h1 class="title ">About Product</h1>
-                        <p class="paragraph "> Fentimand ginger Beer is botanically brewed using the same traditional techniques as Thomas Fentiman beck in 1905. We ferment the finest Chinese ginger roat</p>
+                    <!-- product description -->
+                    <div class="home_about-products__description ">
+                        <h2 class="title">About Product</h2> 
+                        <p class="paragraph">Fentimand ginger Beer is botanically brewed using the same traditional techniques as Thomas Fentiman beck in 1905. We ferment the finest Chinese ginger roat</p>
                     </div>
                 </div>
-                </div>
-        </section>
-        <section>
-            <div class="non-alcohic__values grid-conteiner ">
-                <div class="text-aniamtion">
-                    <h3 class="paragraph">ingredients</h3>
-                    <span class="sub-Paragraph">100% Organic</span>
-                </div>
-                <div class="text-aniamtion">
-                    <h3 class="paragraph">matireal</h3>
-                    <span class="sub-Paragraph">Food Grade</span>
-                </div >
-                <div class="text-aniamtion">
-                    <h3 class="paragraph">Flavor</h3>
-                    <span class="sub-Paragraph">9 Variation</span>
-                </div>
-                <div class="text-aniamtion">
-                    <h3 class="paragraph">Volume</h3>
-                    <span class="sub-Paragraph">335ml</span>
-                </div>
-                <div class="text-aniamtion">
-                    <h3 class="paragraph">Delivery</h3>
-                    <span class="sub-Paragraph">Free</span>
-                </div>
+            </div>
+
+            <!-- ingredients -->
+            <div class="home_ingredients-content ">
+                <dl class="home_ingredients">
+                    <dt class="home_ingredients-title">Ingredients</dt> 
+                    <dd class="home_ingredients-prgph">100% Organic</dd> 
+                </dl>
+                <dl class="home_ingredients">
+                    <dt class="home_ingredients-title">Material</dt> 
+                    <dd class="home_ingredients-prgph">Food Grade</dd>
+                </dl>
+                <dl class="home_ingredients">
+                    <dt class="home_ingredients-title">Flavor</dt>
+                    <dd class="home_ingredients-prgph">9 Variation</dd>
+                </dl>
+                <dl class="home_ingredients">
+                    <dt class="home_ingredients-title">Volume</dt> 
+                    <dd class="home_ingredients-prgph">335ml</dd>
+                </dl>
+                <dl class="home_ingredients">
+                    <dt class="home_ingredients-title">Delivery</dt>
+                    <dd class="home_ingredients-prgph">Free</dd>
+                </dl>
             </div>
         </section>
         <section id="about">
-            <div class="smoothies__content grid-conteiner">
-                <div class="smoothies__description ">
-                    <h1 class="title text-aniamtion">Our sucesse stories and Mission</h1>
-                    <p class="paragraph text-aniamtion">We're proud of what we achieve at Fentimans, with a rich history of Botanically Brewing premium quality drinks with knowledge and expertise that has been passed on from generation to generation of the Fentimans family.</p>
-                    <span class="sub-Paragraph text-aniamtion">We're proud of what we achieve at Fentimans, with a rich history of Botanically lirewing premium quality drinks</span>
+            <div class="about_container grid-conteiner itens_center">
+                <div class="about_descrption description">
+                    <h2 class="about_title title">Our Success Stories and Mission</h2>
+                    <!-- first paragraph -->
+                    <p class="about_first-pgraph paragraph">We're proud of what we achieve at Fentimans, with a rich history of Botanically Brewing premium quality drinks with knowledge and expertise that has been passed on from generation to generation of the Fentimans family.</p>
+                    <!-- second paragraph -->
+                    <p class="about_second-pgraph sub-Paragraph">We're proud of what we achieve at Fentimans, with a rich history of Botanically brewing premium quality drinks</p> 
                 </div>
-                <div class="smoothies__images image-animation">
-                    <figure>
-                        <img src="./img/beer-1.webp" alt="beer">
+                <div class="about_images-content flex-display image-bgc">
+                    <figure class="about_image ">
+                        <img class=" center-image " src="./img/beer-1.webp" alt="Beer bottle">
                     </figure>
-                    <article class="smoothies__card">
-                        <div class="smoothises-card-title">
-                            <h2>40,000+</h2>
-                            <div class="smoothises-icon">
-                                <i class='bxr  bx-trending-up'  ></i>                                     
-                            </div>
+
+                    <article class="about_image-card ">
+                        <!-- Estatística -->
+                        <div class="about_image-card-stats">
+                            <span class="stat-number">40,000+</span>
+                            <i class='bxr bx-trending-up' aria-hidden="true"></i> 
                         </div>
-                        <p>By average skecs Por Weck Around County </p>
-                        <div class="smoothies__coments-card-img">
-                            <img src="./img/peaple-2.png" alt="peaple">
-                            <img src="./img/peaple.png" alt="peaple">
-                        </div>
+                        <p class="stat-description">By average sales per week around the country</p> 
+                        
+                        <!-- Imagens de pessoas -->
+                        <figure class="about_image-card_imgs flex-display">
+                            <img src="./img/peaple-2.png" alt="Person">
+                            <img src="./img/peaple.png" alt="Person">
+                        </figure>
                     </article>
                 </div>
             </div>
-        </section>
-        <section >
-            <div class="smoyhies__card_content grid-conteiner text-aniamtion">
-                <div class="smoyhies-graphic">
-                    <li>merinde dynapio</li>
-                    <div class="smoyhies__network">
-                        <span>NetWork boost</span>
-                        <span>+35%</span>
-                    </div>
-                    <img src="./img/graphic.png" alt="beer">
-                </div>
-            
-                <div class="smoyhis_numbs">
-                    <div class="smoyhies-nbr">
-                        <h1 data-val ="56">56</h1>
-                        <p>Countries supported</p>
-                    </div>
-                    <div class="smoyhies-nbr">
-                        <h1 data-val="122">122+</h1>
-                        <p>International Branches</p>
-                    </div>
-                    <div class="smoyhies-nbr">
-                        <h1 data-val="10000">1M</h1>
-                        <p>sales though-out the world</p>
-                    </div>
+
+            <div class="about_cards-content ">
+                <div class="about_cards">
+                    <!-- itens-card -->
+                    <article class="about_cards-itens">
+                        <ul class="about_cards-itens_label"><li>Meride Dynapion</li></ul>
+                        <div class="about_cards-itens_network">     
+                            <span>Network boost</span>
+                            <span>+35%</span>
+                        </div>
+                        <figure class="about_cards-itens_image">
+                            <img src="./img/graphic.png" alt="Network growth graphic">
+                        </figure>
+                    </article>
+                    <!-- números -->
+                    <!-- <dl class="about_numbs-content flex-display">  -->
+                        <div class="about_numbs-itens flex-display">
+                            <dt>Countries supported</dt>
+                            <dd>56</dd>
+                        </div>
+                        <div class="about_numbs-itens flex-display">
+                            <dt>International Branches</dt>
+                            <dd>122+</dd>
+                        </div>
+                        <div class="about_numbs-itens flex-display">
+                            <dt>Sales throughout the world</dt>
+                            <dd>1M</dd>
+                        </div>
+                    <!-- </dl> -->
                 </div>
             </div>
         </section>
         <section id="products">
-            <div class="intro_content ">
-                <h1 class="title text-aniamtion">Our Product</h1>
-                <p class="paragraph text-aniamtion">our is focused on producing light products that bring comfort and convenience to everyone's life. Our 
-                products are the lights people need to live and thrive. founded in 2019.
+            <header class="products_header header-section flex-display">
+                <h1 class="products_header-title title">Our Products</h1>
+                <p class="products_header-paragraph paragraph">
+                    Our is focused on producing light products that bring comfort and convenience to everyone's life. Our 
+                    products are the lights people need to live and thrive. Founded in 2019.
                 </p>
-            </div>
-            <div class="softDrink__conteiner grid-conteiner">
-                <div class="softDrink__content-card">
-                    <article class="softDrink__card fadeUpCards">
-                        <div class="softDrink__images">
-                            <div class="softDrink__bg"></div>
-                            <img src="./img/beer-1.webp" alt="beer">
-                        </div>
-                        <div class="softDrink__card-desc">
-                        <div class="softDrink__stars">
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                        </div>
-                            <h1>Ginger Beer</h1>
-                            <p> A traditionally brewed gringer beer with a complex teste </p>
-                            <div class="softDrink__prc">
-                                <span>$7.10</span>
-                                <div>
-                                    <button class="softDriks_btnOrange btn-card"></button>
-                                    <button class="softDrink_btnGit btn-card"><i class='bxr  bx-git-merge'></i> </button>
+            </header>
+            <!-- card container -->
+            <div class="products_container grid-conteiner itens_center">
+                <div class="products_content-cards">
+                    <!-- Card 1 -->
+                    <article class="products_cards-itens">
+                        <figure class="products_cards-itens_img-content flex-display">
+                            <div class="products_card-bg"></div>
+                            <img src="./img/beer-1.webp" alt="Rose Lemonade beer bottle">
+                            <figcaption class="sr-only">Rose Lemonade</figcaption>
+                        </figure>
+                        
+                        <div class="products_cards-itens_desc">
+                            <!-- Avaliação com estrelas -->
+                            <div class="products_cards-itens_icons" aria-label="Rating: 5 out of 5 stars">
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                            </div>
+                            
+                            <div class="products_cards-itens_details">
+                                <h2 class="product-title">Rose Lemonade</h2>
+                                <p class="product-description">This versatile plant has uses that extend far beyond its ornamental properties</p>
+                            </div>
+                            
+                            <div class="products_card-itens_price">
+                                <data value="7.10" class="product-price">$7.10</data>
+                                <div class="product-actions flex-display">
+                                    <button class="products_card-itens_price-btn" aria-label="Add to cart">
+                                        <span class="sr-only">Add to cart</span> 
+                                    </button>
+                                    <button class="products_card-itens_price-btn" aria-label="Compare">
+                                        <i class='bxr bx-git-merge' aria-hidden="true"></i>
+                                        <span class="sr-only">Compare</span> 
+                                    </button>
                                 </div>
                             </div>
                         </div>
                     </article>
-                    <article class="softDrink__card fadeUpCards">
-                        <div class="softDrink__images">
-                            <div class="softDrink__bg"></div>
-                            <img src="./img/beer-2.webp" alt="beer">
-                        </div>
-                        <div class="softDrink__card-desc">
-                        <div class="softDrink__stars">
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                        </div>
-                            <h1>Rose Lemonade</h1>
-                            <p> This versatile plant has uses that extend far beyond its ornamental porperties</p>
-                            <div class="softDrink__prc">
-                                <span>$7.10</span>
-                                <div>
-                                    <button class="softDriks_btnOrange btn-card"></button>
-                                    <button class="softDrink_btnGit btn-card"><i class='bxr  bx-git-merge'></i> </button>
+
+                    <!-- Card 2 -->
+                    <article class="products_cards-itens">
+                        <figure class="products_cards-itens_img-content flex-display">
+                            <div class="products_card-bg"></div>
+                            <img src="./img/beer-2.webp" alt="Rose Lemonade beer bottle">
+                            <figcaption class="sr-only">Rose Lemonade</figcaption>
+                        </figure>
+                        
+                        <div class="products_cards-itens_desc">
+                            <div class="products_cards-itens_icons" aria-label="Rating: 5 out of 5 stars">
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                            </div>
+                            
+                            <div class="products_cards-itens_details">
+                                <h2 class="product-title">Rose Lemonade</h2>
+                                <p class="product-description">This versatile plant has uses that extend far beyond its ornamental properties</p>
+                            </div>
+                            
+                            <div class="products_card-itens_price">
+                                <data value="7.10" class="product-price">$7.10</data>
+                                <div class="product-actions flex-display">
+                                    <button class="products_card-itens_price-btn" aria-label="Add to cart">
+                                        <span class="sr-only">Add to cart</span>
+                                    </button>
+                                    <button class="products_card-itens_price-btn" aria-label="Compare">
+                                        <i class='bxr bx-git-merge' aria-hidden="true"></i>
+                                        <span class="sr-only">Compare</span>
+                                    </button>
                                 </div>
                             </div>
                         </div>
                     </article>
-                    <article class="softDrink__card fadeUpCards">
-                        <div class="softDrink__images">
-                            <div class="softDrink__bg"></div>
-                            <img src="./img/beer-3.webp" alt="beer">
-                        </div>
-                        <div class="softDrink__card-desc">
-                        <div class="softDrink__stars">
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                        </div>
-                            <h1>Curiosity Cola</h1>
-                            <p>This warm sweet and widely used spice is obtained from the bark of seceral trees</p>
-                            <div class="softDrink__prc">
-                                <span>$7.10</span>
-                                <div>
-                                    <button class="softDriks_btnOrange btn-card"></button>
-                                    <button class="softDrink_btnGit btn-card"><i class='bxr  bx-git-merge'></i> </button>
+
+                    <!-- Card 3 - Curiosity Cola -->
+                    <article class="products_cards-itens">
+                        <figure class="products_cards-itens_img-content flex-display">
+                            <div class="products_card-bg"></div>
+                            <img src="./img/beer-3.webp" alt="Curiosity Cola beer bottle">
+                            <figcaption class="sr-only">Curiosity Cola</figcaption>
+                        </figure>
+                        
+                        <div class="products_cards-itens_desc">
+                            <div class="products_cards-itens_icons" aria-label="Rating: 5 out of 5 stars">
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                            </div>
+                            
+                            <div class="products_cards-itens_details">
+                                <h2 class="product-title">Curiosity Cola</h2>
+                                <p class="product-description">This warm sweet and widely used spice is obtained from the bark of several trees</p>
+                            </div>
+                            
+                            <div class="products_card-itens_price">
+                                <data value="7.10" class="product-price">$7.10</data>
+                                <div class="product-actions flex-display">
+                                    <button class="products_card-itens_price-btn" aria-label="Add to cart">
+                                        <span class="sr-only">Add to cart</span>
+                                    </button>
+                                    <button class="products_card-itens_price-btn" aria-label="Compare">
+                                        <i class='bxr bx-git-merge' aria-hidden="true"></i>
+                                        <span class="sr-only">Compare</span>
+                                    </button>
                                 </div>
                             </div>
                         </div>
                     </article>
-                    <article class="softDrink__card fadeUpCards">
-                        <div class="softDrink__images">
-                            <div class="softDrink__bg"></div>
-                            <img src="./img/beer-8.webp" alt="beer">
-                        </div>
-                        <div class="softDrink__card-desc">
-                        <div class="softDrink__stars">
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                        </div>
-                            <h1>Cherry cola </h1>
-                            <p>Sweet bodied flaour-filled cola that is best served over lashings of ice</p>
-                            <div class="softDrink__prc">
-                                <span>$7.10</span>
-                                <div>
-                                    <button class="softDriks_btnOrange btn-card"></button>
-                                    <button class="softDrink_btnGit btn-card"><i class='bxr  bx-git-merge'></i> </button>
+
+                    <!-- Card 4 - Cherry Cola -->
+                    <article class="products_cards-itens">
+                        <figure class="products_cards-itens_img-content flex-display">
+                            <div class="products_card-bg"></div>
+                            <img src="./img/beer-8.webp" alt="Cherry Cola beer bottle">
+                            <figcaption class="sr-only">Cherry Cola</figcaption>
+                        </figure>
+                        
+                        <div class="products_cards-itens_desc">
+                            <div class="products_cards-itens_icons" aria-label="Rating: 5 out of 5 stars">
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                            </div>
+                            
+                            <div class="products_cards-itens_details">
+                                <h2 class="product-title">Cherry Cola</h2>
+                                <p class="product-description">Sweet bodied flavour-filled cola that is best served over lashings of ice</p>
+                            </div>
+                            
+                            <div class="products_card-itens_price">
+                                <data value="7.10" class="product-price">$7.10</data>
+                                <div class="product-actions flex-display">
+                                    <button class="products_card-itens_price-btn" aria-label="Add to cart">
+                                        <span class="sr-only">Add to cart</span>
+                                    </button>
+                                    <button class="products_card-itens_price-btn" aria-label="Compare">
+                                        <i class='bxr bx-git-merge' aria-hidden="true"></i>
+                                        <span class="sr-only">Compare</span>
+                                    </button>
                                 </div>
                             </div>
                         </div>
                     </article>
-                    <article class="softDrink__card fadeUpCards">
-                        <div class="softDrink__images">
-                            <div class="softDrink__bg"></div>
-                            <img src="./img/beer-9.webp" alt="beer">
-                        </div>
-                        <div class="softDrink__card-desc">
-                        <div class="softDrink__stars">
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                        </div>
-                            <h1>Dandelion & Burdock</h1>
-                            <p> Rich source of citamins end minerals such as vitamin A vitamin C</p>
-                            <div class="softDrink__prc">
-                                <span>$7.10</span>
-                                <div>
-                                    <button class="softDriks_btnOrange btn-card"></button>
-                                    <button class="softDrink_btnGit btn-card"><i class='bxr  bx-git-merge'></i> </button>
+
+                    <!-- Card 5 - Dandelion & Burdock -->
+                    <article class="products_cards-itens">
+                        <figure class="products_cards-itens_img-content flex-display">
+                            <div class="products_card-bg"></div>
+                            <img src="./img/beer-9.webp" alt="Dandelion and Burdock beer bottle">
+                            <figcaption class="sr-only">Dandelion &amp; Burdock</figcaption>
+                        </figure>
+                        
+                        <div class="products_cards-itens_desc">
+                            <div class="products_cards-itens_icons" aria-label="Rating: 5 out of 5 stars">
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                            </div>
+                            
+                            <div class="products_cards-itens_details">
+                                <h2 class="product-title">Dandelion &amp; Burdock</h2>
+                                <p class="product-description">Rich source of vitamins and minerals such as vitamin A and vitamin C</p>
+                            </div>
+                            
+                            <div class="products_card-itens_price">
+                                <data value="7.10" class="product-price">$7.10</data>
+                                <div class="product-actions flex-display">
+                                    <button class="products_card-itens_price-btn" aria-label="Add to cart">
+                                        <span class="sr-only">Add to cart</span>
+                                    </button>
+                                    <button class="products_card-itens_price-btn" aria-label="Compare">
+                                        <i class='bxr bx-git-merge' aria-hidden="true"></i>
+                                        <span class="sr-only">Compare</span>
+                                    </button>
                                 </div>
                             </div>
                         </div>
                     </article>
-                    <article class="softDrink__card fadeUpCards">
-                        <div class="softDrink__images">
-                            <div class="softDrink__bg"></div>
-                            <img src="./img/beer-11.webp" alt="beer">
-                        </div>
-                        <div class="softDrink__card-desc">
-                        <div class="softDrink__stars">
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                            <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                        </div>
-                            <h1>Lemon Shandy</h1>
-                            <p> traditionally brewed craft beer bkended with natural lemon juice </p>
-                            <div class="softDrink__prc">
-                                <span>$7.10</span>
-                                <div>
-                                    <button class="softDriks_btnOrange btn-card"></button>
-                                    <button class="softDrink_btnGit btn-card"><i class='bxr  bx-git-merge'></i> </button>
+
+                    <!-- Card 6 - Lemon Shandy -->
+                    <article class="products_cards-itens">
+                        <figure class="products_cards-itens_img-content flex-display">
+                            <div class="products_card-bg"></div>
+                            <img src="./img/beer-11.webp" alt="Lemon Shandy beer bottle">
+                            <figcaption class="sr-only">Lemon Shandy</figcaption>
+                        </figure>
+                        
+                        <div class="products_cards-itens_desc">
+                            <div class="products_cards-itens_icons" aria-label="Rating: 5 out of 5 stars">
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                                <i class='bxr bxs-star' aria-hidden="true"></i>
+                            </div>
+                            
+                            <div class="products_cards-itens_details">
+                                <h2 class="product-title">Lemon Shandy</h2>
+                                <p class="product-description">Traditionally brewed craft beer blended with natural lemon juice</p>
+                            </div>
+                            
+                            <div class="products_card-itens_price">
+                                <data value="7.10" class="product-price">$7.10</data>
+                                <div class="product-actions flex-display">
+                                    <button class="products_card-itens_price-btn" aria-label="Add to cart">
+                                        <span class="sr-only">Add to cart</span>
+                                    </button>
+                                    <button class="products_card-itens_price-btn" aria-label="Compare">
+                                        <i class='bxr bx-git-merge' aria-hidden="true"></i>
+                                        <span class="sr-only">Compare</span>
+                                    </button>
                                 </div>
                             </div>
                         </div>
@@ -328,143 +426,145 @@
             </div>
         </section>
         <section id="stories">
-            <div class="about intro_content ">
-                <h1 class="title text-aniamtion">why Chosse Our Ottomans and Stools?</h1>
-                <p class="paragraph text-aniamtion">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consectetur quidem ab praesentium esse 
-                </p>
-            </div>
-            <div class="about_content grid-conteiner">
-                <article class="about_card fadeUpCards">
-                    <div class="about_cardImgs">
-                        <figure>
-                            <img src="./img/icone1.png" alt="icon">
+            <header class="stories_header header-section flex-display">
+                <h1 class="title">Why Choose Our Ottomans and Stools?</h1> 
+                <p class="paragraph">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consectetur quidem ab praesentium esse</p>
+            </header>
+            <div class="stories_container image-bgc">
+                <div class="stories_cards-content  grid-conteiner itens_center ">
+                    <article class="stories_cards flex-display">
+                        <figure class="stories_cards-img">
+                            <img src="./img/icone1.png" alt="Natural ingredients icon">
                         </figure>
-                    </div>
-                    <div class="about_cardDesc">
-                        <h4>Natural ingredients</h4>
-                        <p>We use only the freshest natural ingredients, sourced locally and responsaibly</p>
-                    </div>
-                </article>
-                <article class="about_card fadeUpCards">
-                    <div class="about_cardImgs">
-                        <figure>
-                            <img src="./img/icone2.png" alt="icon">
+                        <div class="stories_cards-desc ">
+                            <h4>Natural ingredients</h4>
+                            <p>We use only the freshest natural ingredients, sourced locally and responsibly</p>
+                        </div>
+                    </article>
+                    <article class="stories_cards flex-display">
+                        <figure class="stories_cards-img">
+                            <img src="./img/icone2.png" alt="Variety and innovation icon">
                         </figure>
-                    </div>
-                    <div class="about_cardDesc">
-                        <h4>Variety and Innovation</h4>
-                        <p>Our range of drinks offers diverse flavors and innovative combninations,</p>
-                    </div>
-                </article>
-                <article class="about_card fadeUpCards">
-                    <div class="about_cardImgs">
-                        <figure>
-                            <img src="./img/icon3.png" alt="icon">
+                        <div class="stories_cards-desc">
+                            <h4>Variety and Innovation</h4>
+                            <p>Our range of drinks offers diverse flavors and innovative combinations</p> 
+                        </div>
+                    </article>
+                    <article class="stories_cards flex-display">
+                        <figure class="stories_cards-img">
+                            <img src="./img/icon3.png" alt="Health and wellness icon">
                         </figure>
-                    </div>
-                    <div class="about_cardDesc">
-                        <h4>Health and Wellness</h4>
-                        <p> Each drink is formulated to not only taste freat but also provide health benefits</p>
-                    </div>
-                </article>
-                <article class="about_card fadeUpCards">
-                    <div class="about_cardImgs">
-                        <figure>
-                            <img src="./img/icon4.png" alt="icon">
+                        <div class="stories_cards-desc">
+                            <h4>Health and Wellness</h4>
+                            <p>Each drink is formulated to not only taste great but also provide health benefits</p> 
+                        </div>
+                    </article>
+                    <article class="stories_cards flex-display">
+                        <figure class="stories_cards-img">
+                            <img src="./img/icon4.png" alt="Transparency icon">
                         </figure>
-                    </div>
-                    <div class="about_cardDesc">
-                        <h4>Transparency</h4>
-                        <p>We believe in Transparency, providing informationthe origins of aur ingredients</p>
-                    </div>
-                </article>
+                        <div class="stories_cards-desc">
+                            <h4>Transparency</h4>
+                            <p>We believe in Transparency, providing information the origins of our ingredients</p>
+                        </div>
+                    </article>
+                </div>
             </div>
         </section>
-        <section id="sercive">
-            <div class="intro_content ">
-                <h1 class="title text-aniamtion">why Customes Say?</h1>
-                <p class="paragraph text-aniamtion">Whay sir end believe repect. Always get adiues nature day course for common my little garret repai to desire he esteem.
-                </p>
-            </div>
-            <div class="service_content grid-conteiner">
-                <div class="service_description ">
-                    <h3 class="text-aniamtion"> Great Service!!</h3>
-                    <p class="paragraph text-aniamtion">This Cola does indeed like it's been made in a different time, whem it was sold as a "health drink" in pharmacies. some may find it a bit "clinical"-tasting:also it is not very fizzy but it remains drinkable even if left open when band-name colas would lose all ffizz and become a sticky liquid.</p>
-                    <div class="softDrink__stars text-aniamtion">
-                        <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                        <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                        <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                        <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
-                        <i class='bxr  bxs-star bx-flip-horizontal'  style='color:#ffb316'></i> 
+        <section id="service"> 
+            <header class="service_header header-section flex-display"> 
+                <h1 class="title">Why Customers Say?</h1> 
+                <p class="paragraph">Why sir end believe respect. Always get advice nature day course for common my little garret repair to desire he esteem.</p>
+            </header>
+            <div class="service_content grid-conteiner itens_center"> 
+                <div class="service_description order-item description"> 
+                    <h3 class="service_desc-title">Great Service!!</h3>
+                    <p class="service_desc-pgraph paragraph">This Cola does indeed like it's been made in a different time, when it was sold as a "health drink" in pharmacies. Some may find it a bit "clinical"-tasting; also it is not very fizzy but it remains drinkable even if left open when brand-name colas would lose all fizz and become a sticky liquid.</p>
+
+                    <div class="products_cards-itens_icons" aria-label="Rating: 5 out of 5 stars">
+                        <i class='bxr bxs-star' aria-hidden="true"></i>
+                        <i class='bxr bxs-star' aria-hidden="true"></i>
+                        <i class='bxr bxs-star' aria-hidden="true"></i>
+                        <i class='bxr bxs-star' aria-hidden="true"></i>
+                        <i class='bxr bxs-star' aria-hidden="true"></i>
                     </div>
-                    <div class="text-aniamtion">
+                    <div class="service_desc-nation">
                         <h4>Lucas S Cordeiro</h4>
                         <span>Salvador</span>
                     </div>
                 </div>
-                <div class="service_images image-animation">
-                    <div class="servioce_image-bg"></div>
-                    <figure>
-                        <img src="./img/weman-drick.png" alt="">
+                <div class="service_image-content"> 
+                    <div class="service_image-bg"></div> 
+                    <figure >
+                        <img class="center-image" src="./img/weman-drick.png" alt="Woman drinking beverage"> 
                     </figure>
+                </div>
             </div>
-        </div>
         </section>
         <section id="join">
-            <div class="join_content grid-conteiner">
-                <div class="join_email ">
-                    <h3 class="title">Our Newsletter</h3>
+            <div class="join_container grid-conteiner itens_center">
+                
+                <div class="join_sent">
+                    <h2 class="title">Our Newsletter</h2>
                     <form class="join_form" action="#">
-                        <input type="email" name="" placeholder="Enter Your Email" >
-                        <button class="button">Submit</button>
+                        <input type="email" name="email" placeholder="Enter Your Email" aria-label="Email address"> 
+                        <button class="button" type="submit">Submit</button>
                     </form>
                 </div>
-                <div class="join_image image-animation">
+                <div class="join_image order-item">
                     <figure>
-                        <img src="./img/softer-tres.png" alt="beer">
+                        <img class="center-image" src="./img/softer-tres.png" alt="Three soft drinks bottles">
+                        <figcaption class="sr-only">Our soft drink collection</figcaption>
                     </figure>
                 </div>
             </div>
         </section>
     </main>
     <footer>
-        <div class="footer_conteiner ">
+        <div class="footer_container"> 
             <div class="footer_description">
                 <div class="footer_logo">
                     <figure>
-                        <img src="./img/logo.webp" alt="logo">
+                        <img src="./img/logo.webp" alt="Fentimans company logo">
+                        <figcaption class="sr-only">Fentimans company logo</figcaption>
                     </figure>
                 </div>
-                <div class="footer_links">
-                    <ul>
-                        <li>
+                <div >
+                    <ul class="footer_links flex-display" aria-label="Footer navigation links"> 
+                        <li class="footer_list">
                             <a href="#product">Product</a>
                         </li>
-                        <li>
+                        <li class="footer_list">
                             <a href="#features">Features</a>
                         </li>
-                        <li>
+                        <li class="footer_list">
                             <a href="#reviews">Reviews</a>
                         </li>
-                        <li>
+                        <li class="footer_list">
                             <a href="#about">About us</a>
                         </li>
                     </ul>
                 </div>
                 <div class="footer_midia">
-                    <i class="ri-instagram-line"></i>
-                    <i class="ri-whatsapp-line"></i>
-                    <i class="ri-linkedin-box-line"></i>
+                    <a href="#" aria-label="Follow us on Instagram"> 
+                        <i class="ri-instagram-line" aria-hidden="true"></i>
+                    </a>
+                    <a href="#" aria-label="Contact us on WhatsApp"> 
+                        <i class="ri-whatsapp-line" aria-hidden="true"></i>
+                    </a>
+                    <a href="#" aria-label="Connect with us on LinkedIn"> 
+                        <i class="ri-linkedin-box-line" aria-hidden="true"></i>
+                    </a>
                 </div>
             </div>
-            <div class="footer_bg">
+            <div class="footer_bg flex-display">
                 <div>
-                    <p>&copy; 2025 Made from Lucas Silva Cordeiro </p>
+                    <p>&copy; 2025 Made from Lucas Silva Cordeiro</p>
                 </div>
             </div>
         </div>
     </footer>
-    </div> 
-    <script src="./script.js"></script>
+</body>
+</html>
 </body>
 </html>

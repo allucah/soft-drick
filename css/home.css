@@ -1,0 +1,125 @@
+
+/* -----> description <----- */
+.home_description{
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+.home_title.title{
+  font-size: var(--font-size-h1);
+  font-weight: 800;
+}
+.home_number{
+  font-weight: 600;
+  color: var(--color-title);
+  padding: .5rem 1.2rem;
+  position: relative;
+}
+.home_number::before{
+  content: '';
+  width: 17px;
+  height: 2px;
+  position: absolute;
+  background-color: var(--color-title);
+  left: 0;
+  top: 1.2rem;
+}
+.home_button{
+  max-width: 150px;
+}
+/* -----> images <----- */
+.home_images{
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.home_images .img:nth-child(2){
+  transform: translate(-174px, 23px);
+  z-index: 1;
+  width: 200px;
+}
+.image-bgc::after {
+  content: "";
+  position: absolute;
+  border-radius: 20px 50px 110px 230px;
+  background-color: var(--color-second-bg);
+  pointer-events: none;
+  filter: blur(150px);
+  left: 50px;
+  width: 200px;
+  height: 300px;
+  z-index: -1;
+}
+
+/* -----> about products <----- */
+.home_about-products{
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+.home_about-products__description{
+  order: -1;
+  align-items: start;
+  justify-content: start;
+}
+.home_about-products__description .title{
+  font-size: var(--font-size-p);
+}
+.home_about-products__description .paragraph {
+    font-size: 0.875rem;
+    font-weight: 400;
+} 
+.home_about-products__card{
+  /* width: 200px; */
+  border-top-left-radius: 7rem;
+  background-color: var(--color);
+  box-shadow: 0 0px 6px rgba(0, 0, 0, 0.2);
+  padding-block-end: 0.5rem;
+  position: relative;
+}
+.home_about-products__img figcaption{
+  order: -1;
+  rotate: -90deg;
+  width: 16px;
+  transform: translate(-32px,10px);
+}
+.home_about-products__img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.home_about-products__img img{
+    width: 100px;
+}
+.home_about-products__price{
+  display: flex;
+  gap: 1.3rem;
+  padding-bottom: 1.4rem;
+  position: relative;
+}
+.home_about-products__price::before{
+    content: '';
+    width: 66px;
+    height: 17px;
+    left: .8rem;
+    top: 1.2rem;
+    position: absolute;
+    border-bottom: 1px solid var(--color-title-secondary);
+    border-inline: 1px solid var(--color-title-secondary);
+}
+.home_ingredients-content{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding-top: 2rem;
+  flex-wrap: wrap;
+  gap: 4rem;
+  text-align: center;
+}
+.home_ingredients{
+  flex-grow: 1;
+}
+.home_ingredients-title{
+  color: var(--color-title-secondary);
+}
