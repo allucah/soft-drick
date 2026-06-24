@@ -27,7 +27,7 @@
 }
 .icons {
   display: flex;
-  font-size: 1.2rem;
+  font-size: 1.7rem;
   gap: 0.3rem;
   color: rgb(255, 255, 255);
   cursor: pointer;
@@ -126,7 +126,8 @@
 .nav__close {
   position: absolute;
   right: 1rem;
-  top: 1rem;
+  top: 2rem;
+  color: var(--color-title);
 }
 .nav__imgs img {
   width: 100px;
@@ -144,7 +145,6 @@
   top: 0;
 }
 /* ------> shadow-header <------*/
-.shadow-header {
+.header[data-scrolled="true"] {
   box-shadow: var(--shadow-md);
-  background-color: var(--color-bg);
 }

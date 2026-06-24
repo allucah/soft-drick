@@ -11,7 +11,7 @@
 
 </head>
 <body>
-    <header class="header" id="header">
+    <header class="header" id="header" data-scrolled="false">
         <nav class="nav">
             <a href="#" class="nav__logo flex-display">
                 <img src="./img/logo.webp" alt="Fentimans logo">
@@ -64,24 +64,24 @@
     </header>
     <main>
         <section id="home">
-            <div data-anima-container class="home_container grid-conteiner">
+            <div data-anime-container class="home_container grid-conteiner">
                 <!-- column 1: description -->
-                <div class="home_description ">
-                    <h2 data-anima-itens class="home_title title">Cola</h1> 
-                    <p data-anima-itens class="home_paragraph paragraph">This curiously invigorating cola is inspired by traditional colas from yesteryear and made using infusions of the finest herbal ingredients including sweet cinnamon.</p>
-                    <span data-anima-itens class="home_number " data-number="280.00">$280.00</span>
-                    <button data-anima-itens class="home_button button">Buy Now!</button>
+                <div data-anime-container class="home_description">
+                    <h2 data-anime-item class="home_title title">Cola</h1> 
+                    <p data-anime-item class="home_paragraph paragraph">This curiously invigorating cola is inspired by traditional colas from yesteryear and made using infusions of the finest herbal ingredients including sweet cinnamon.</p>
+                    <span data-anime-item class="home_number " data-number="280.00">$280.00</span>
+                    <button data-anime-item class="home_button button">Buy Now!</button>
                 </div>
                 <!-- column 2: images -->
                 <div class="home_images-content">
-                    <figure class="home_images image-bgc">    
-                        <img class="img center-image" src="./img/beer-1.webp" alt="Cola bottle">
+                    <figure data-animation-class="showImg" class="home_images image-bgc ">    
+                        <img class="img center-image " src="./img/beer-1.webp" alt="Cola bottle">
                         <img class="img" src="./img/beer-1.webp" alt="Cola bottle">
                     </figure>
                 </div>
                 <!-- column 3: about products -->
                 <div class="home_about-products">
-                    <article class="home_about-products__card flex-display">
+                    <article data-anime-item class="home_about-products__card flex-display">
                         <figure class="home_about-products__img">
                             <img src="./img/beer-1.webp" alt="Peach Malt beer bottle">
                             <figcaption>Peach Malt</figcaption>
@@ -96,14 +96,14 @@
                     </article>
                     <!-- product description -->
                     <div class="home_about-products__description ">
-                        <h2 class="title">About Product</h2> 
-                        <p class="paragraph">Fentimand ginger Beer is botanically brewed using the same traditional techniques as Thomas Fentiman beck in 1905. We ferment the finest Chinese ginger roat</p>
+                        <h2 data-anime-item class="title">About Product</h2> 
+                        <p data-anime-item class="paragraph">Fentimand ginger Beer is botanically brewed using the same traditional techniques as Thomas Fentiman beck in 1905. We ferment the finest Chinese ginger roat</p>
                     </div>
                 </div>
             </div>
 
             <!-- ingredients -->
-            <div class="home_ingredients-content ">
+            <div class="home_ingredients-content anima-autoShow">
                 <dl class="home_ingredients">
                     <dt class="home_ingredients-title">Ingredients</dt> 
                     <dd class="home_ingredients-prgph">100% Organic</dd> 
@@ -127,16 +127,16 @@
             </div>
         </section>
         <section id="about">
-            <div class="about_container grid-conteiner itens_center">
+            <div data-anime-container class="about_container grid-conteiner itens_center">
                 <div class="about_descrption description">
-                    <h2 class="about_title title">Our Success Stories and Mission</h2>
+                    <h2 data-anime-item class="about_title title">Our Success Stories and Mission</h2>
                     <!-- first paragraph -->
-                    <p class="about_first-pgraph paragraph">We're proud of what we achieve at Fentimans, with a rich history of Botanically Brewing premium quality drinks with knowledge and expertise that has been passed on from generation to generation of the Fentimans family.</p>
+                    <p data-anime-item class="about_first-pgraph paragraph">We're proud of what we achieve at Fentimans, with a rich history of Botanically Brewing premium quality drinks with knowledge and expertise that has been passed on from generation to generation of the Fentimans family.</p>
                     <!-- second paragraph -->
-                    <p class="about_second-pgraph sub-Paragraph">We're proud of what we achieve at Fentimans, with a rich history of Botanically brewing premium quality drinks</p> 
+                    <p data-anime-item class="about_second-pgraph sub-Paragraph">We're proud of what we achieve at Fentimans, with a rich history of Botanically brewing premium quality drinks</p> 
                 </div>
-                <div class="about_images-content flex-display image-bgc">
-                    <figure class="about_image ">
+                <div data-animation-class="showImg" class="about_images-content flex-display image-bgc ">
+                    <figure  class="about_image ">
                         <img class=" center-image " src="./img/beer-1.webp" alt="Beer bottle">
                     </figure>
 
@@ -189,7 +189,7 @@
             </div>
         </section>
         <section id="products">
-            <header class="products_header header-section flex-display">
+            <header class="products_header header-section flex-display anima-autoShow">
                 <h1 class="products_header-title title">Our Products</h1>
                 <p class="products_header-paragraph paragraph">
                     Our is focused on producing light products that bring comfort and convenience to everyone's life. Our 
@@ -198,9 +198,9 @@
             </header>
             <!-- card container -->
             <div class="products_container grid-conteiner itens_center">
-                <div class="products_content-cards">
+                <div data-anime-container class="products_content-cards">
                     <!-- Card 1 -->
-                    <article class="products_cards-itens">
+                    <article data-anime-item class="products_cards-itens">
                         <figure class="products_cards-itens_img-content flex-display">
                             <div class="products_card-bg"></div>
                             <img src="./img/beer-1.webp" alt="Rose Lemonade beer bottle">
@@ -238,7 +238,7 @@
                     </article>
 
                     <!-- Card 2 -->
-                    <article class="products_cards-itens">
+                    <article data-anime-item class="products_cards-itens">
                         <figure class="products_cards-itens_img-content flex-display">
                             <div class="products_card-bg"></div>
                             <img src="./img/beer-2.webp" alt="Rose Lemonade beer bottle">
@@ -275,7 +275,7 @@
                     </article>
 
                     <!-- Card 3 - Curiosity Cola -->
-                    <article class="products_cards-itens">
+                    <article data-anime-item class="products_cards-itens">
                         <figure class="products_cards-itens_img-content flex-display">
                             <div class="products_card-bg"></div>
                             <img src="./img/beer-3.webp" alt="Curiosity Cola beer bottle">
@@ -312,7 +312,7 @@
                     </article>
 
                     <!-- Card 4 - Cherry Cola -->
-                    <article class="products_cards-itens">
+                    <article data-anime-item class="products_cards-itens">
                         <figure class="products_cards-itens_img-content flex-display">
                             <div class="products_card-bg"></div>
                             <img src="./img/beer-8.webp" alt="Cherry Cola beer bottle">
@@ -349,7 +349,7 @@
                     </article>
 
                     <!-- Card 5 - Dandelion & Burdock -->
-                    <article class="products_cards-itens">
+                    <article data-anime-item class="products_cards-itens">
                         <figure class="products_cards-itens_img-content flex-display">
                             <div class="products_card-bg"></div>
                             <img src="./img/beer-9.webp" alt="Dandelion and Burdock beer bottle">
@@ -386,7 +386,7 @@
                     </article>
 
                     <!-- Card 6 - Lemon Shandy -->
-                    <article class="products_cards-itens">
+                    <article data-anime-item class="products_cards-itens">
                         <figure class="products_cards-itens_img-content flex-display">
                             <div class="products_card-bg"></div>
                             <img src="./img/beer-11.webp" alt="Lemon Shandy beer bottle">
@@ -426,13 +426,13 @@
             </div>
         </section>
         <section id="stories">
-            <header class="stories_header header-section flex-display">
+            <header class="stories_header header-section flex-display anima-autoShow">
                 <h1 class="title">Why Choose Our Ottomans and Stools?</h1> 
                 <p class="paragraph">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consectetur quidem ab praesentium esse</p>
             </header>
-            <div class="stories_container image-bgc">
+            <div data-anime-container class="stories_container image-bgc">
                 <div class="stories_cards-content  grid-conteiner itens_center ">
-                    <article class="stories_cards flex-display">
+                    <article data-anime-item class="stories_cards flex-display">
                         <figure class="stories_cards-img">
                             <img src="./img/icone1.png" alt="Natural ingredients icon">
                         </figure>
@@ -441,7 +441,7 @@
                             <p>We use only the freshest natural ingredients, sourced locally and responsibly</p>
                         </div>
                     </article>
-                    <article class="stories_cards flex-display">
+                    <article data-anime-item class="stories_cards flex-display">
                         <figure class="stories_cards-img">
                             <img src="./img/icone2.png" alt="Variety and innovation icon">
                         </figure>
@@ -450,7 +450,7 @@
                             <p>Our range of drinks offers diverse flavors and innovative combinations</p> 
                         </div>
                     </article>
-                    <article class="stories_cards flex-display">
+                    <article data-anime-item class="stories_cards flex-display">
                         <figure class="stories_cards-img">
                             <img src="./img/icon3.png" alt="Health and wellness icon">
                         </figure>
@@ -459,7 +459,7 @@
                             <p>Each drink is formulated to not only taste great but also provide health benefits</p> 
                         </div>
                     </article>
-                    <article class="stories_cards flex-display">
+                    <article data-anime-item class="stories_cards flex-display">
                         <figure class="stories_cards-img">
                             <img src="./img/icon4.png" alt="Transparency icon">
                         </figure>
@@ -472,28 +472,28 @@
             </div>
         </section>
         <section id="service"> 
-            <header class="service_header header-section flex-display"> 
+            <header class="service_header header-section flex-display anima-autoShow"> 
                 <h1 class="title">Why Customers Say?</h1> 
                 <p class="paragraph">Why sir end believe respect. Always get advice nature day course for common my little garret repair to desire he esteem.</p>
             </header>
-            <div class="service_content grid-conteiner itens_center"> 
+            <div data-anime-container="" class="service_content grid-conteiner itens_center"> 
                 <div class="service_description order-item description"> 
-                    <h3 class="service_desc-title">Great Service!!</h3>
-                    <p class="service_desc-pgraph paragraph">This Cola does indeed like it's been made in a different time, when it was sold as a "health drink" in pharmacies. Some may find it a bit "clinical"-tasting; also it is not very fizzy but it remains drinkable even if left open when brand-name colas would lose all fizz and become a sticky liquid.</p>
+                    <h3 data-anime-item class="service_desc-title">Great Service!!</h3>
+                    <p data-anime-item class="service_desc-pgraph paragraph">This Cola does indeed like it's been made in a different time, when it was sold as a "health drink" in pharmacies. Some may find it a bit "clinical"-tasting; also it is not very fizzy but it remains drinkable even if left open when brand-name colas would lose all fizz and become a sticky liquid.</p>
 
-                    <div class="products_cards-itens_icons" aria-label="Rating: 5 out of 5 stars">
+                    <div data-anime-item class="products_cards-itens_icons" aria-label="Rating: 5 out of 5 stars">
                         <i class='bxr bxs-star' aria-hidden="true"></i>
                         <i class='bxr bxs-star' aria-hidden="true"></i>
                         <i class='bxr bxs-star' aria-hidden="true"></i>
                         <i class='bxr bxs-star' aria-hidden="true"></i>
                         <i class='bxr bxs-star' aria-hidden="true"></i>
                     </div>
-                    <div class="service_desc-nation">
+                    <div data-anime-item class="service_desc-nation">
                         <h4>Lucas S Cordeiro</h4>
                         <span>Salvador</span>
                     </div>
                 </div>
-                <div class="service_image-content"> 
+                <div data-animation-class="showImg" class="service_image-content "> 
                     <div class="service_image-bg"></div> 
                     <figure >
                         <img class="center-image" src="./img/weman-drick.png" alt="Woman drinking beverage"> 
@@ -502,17 +502,17 @@
             </div>
         </section>
         <section id="join">
-            <div class="join_container grid-conteiner itens_center">
+            <div data-anime-container="" class="join_container grid-conteiner itens_center">
                 
                 <div class="join_sent">
-                    <h2 class="title">Our Newsletter</h2>
+                    <h2 data-anime-item class="title">Our Newsletter</h2>
                     <form class="join_form" action="#">
-                        <input type="email" name="email" placeholder="Enter Your Email" aria-label="Email address"> 
-                        <button class="button" type="submit">Submit</button>
+                        <input data-anime-item type="email" name="email" placeholder="Enter Your Email" aria-label="Email address"> 
+                        <button data-anime-item class="button" type="submit">Submit</button>
                     </form>
                 </div>
-                <div class="join_image order-item">
-                    <figure>
+                <div data-animation-class="showImg" class="join_image order-item " >
+                    <figure >
                         <img class="center-image" src="./img/softer-tres.png" alt="Three soft drinks bottles">
                         <figcaption class="sr-only">Our soft drink collection</figcaption>
                     </figure>
@@ -564,6 +564,7 @@
             </div>
         </div>
     </footer>
+    <script type="module" src="main.js"></script>
 </body>
 </html>
 </body>

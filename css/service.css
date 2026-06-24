@@ -23,6 +23,10 @@
 .service_image-content{
     position: relative;
 }
+.service_image-content img{
+transform: translate(-38px, 0px);
+
+}
 .service_image-bg{
     width: 100%;
     height: 72%;
